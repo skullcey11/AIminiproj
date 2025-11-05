@@ -1,0 +1,57 @@
+.streamlit/secrets.toml
+kaggle.json
+/wlasl_data/
+
+# -----------------------------------------------------------------------------
+# 3. PYTHON VIRTUAL ENVIRONMENTS
+# -----------------------------------------------------------------------------
+# Ignore virtual environment folders, which store installed packages.
+# The `requirements.txt` file is used to recreate this environment.
+venv/
+env/
+.venv/
+.env/
+*env/
+
+
+# -----------------------------------------------------------------------------
+# 4. PYTHON CACHE & COMPILED FILES
+# -----------------------------------------------------------------------------
+# Ignore Python's bytecode cache and compiled files.
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# -----------------------------------------------------------------------------
+# 5. PYTHON PACKAGING & INSTALLATION
+# -----------------------------------------------------------------------------
+# Ignore files related to building and distributing Python packages.
+.eggs/
+*.egg-info/
+*.egg
+dist/
+build/
+parts/
+bin/
+include/
+lib/
+lib64/
+local/
+
+
+# -----------------------------------------------------------------------------
+# 6. IDE / EDITOR CONFIGURATION FILES
+# -----------------------------------------------------------------------------
+# Ignore configuration files from popular code editors like VSCode and PyCharm.
+.vscode/
+.idea/
+
+
+# -----------------------------------------------------------------------------
+# 7. OPERATING SYSTEM & SYSTEM FILES
+# -----------------------------------------------------------------------------
+# Ignore system-specific files that don't belong in the project.
+.DS_Store          # macOS
+Thumbs.db          # Windows
