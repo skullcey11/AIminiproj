@@ -1,6 +1,0 @@
-“I am going to the market to buy some fruits.”	go market buy fruit
-“The boy is playing in the park.”	boy playing park
-“She is studying hard for exams.”	studying hard exam
-
-
-GIPHY_API_KEY = "enplVtsadIU3o7rjYqK91yFjhMV5m2HN"
